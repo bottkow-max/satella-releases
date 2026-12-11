@@ -4,7 +4,7 @@
   "state": "in_progress",
   "durationSeconds": null,
   "checks": {
-    "genesisA": "in_progress",
+    "genesisA": "success",
     "genesisB": "success",
     "personality": "in_progress",
     "stability": "success",
@@ -23,5 +23,5 @@
     "signing14_6_3": "success",
     "publication14_6_3": "success"
   },
-  "publishedAt": "2026-12-11T07:47:53Z"
+  "publishedAt": "2026-12-11T07:48:11Z"
 }
