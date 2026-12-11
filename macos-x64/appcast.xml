@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Satella Desktop Spirit</title>
         <item>
-            <title>14.7.0</title>
-            <pubDate>Fri, 11 Dec 2026 07:52:52 +0000</pubDate>
-            <sparkle:version>103</sparkle:version>
-            <sparkle:shortVersionString>14.7.0</sparkle:shortVersionString>
+            <title>14.7.1</title>
+            <pubDate>Fri, 11 Dec 2026 09:03:32 +0000</pubDate>
+            <sparkle:version>104</sparkle:version>
+            <sparkle:shortVersionString>14.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/bottkow-max/satella-releases/releases/download/v14.7.0-build103-macos-x64/SATELLA-14.7.0-build103-macos-x64.dmg" length="16742998" type="application/octet-stream" sparkle:edSignature="M9efGXK+5kwJPs7o3nCIbtPpc8vqU6tZ25vdwyNQPCzaRAuo/kXl1WZA0lxKk2iGAN+T9vHWWmCWdIJ1/Kk5Dw=="></enclosure>
+            <enclosure url="https://github.com/bottkow-max/satella-releases/releases/download/v14.7.1-build104-macos-x64/SATELLA-14.7.1-build104-macos-x64.dmg" length="16749415" type="application/octet-stream" sparkle:edSignature="rubz+xzEqHoO+c5AVLz7xbWfiJl9UDN1X3WW9ztRzlxdxvuH2gb0RoAvfzVQaWf7/ZmkXxKNLYc34lpYjUS3DQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7QZnKAkQ7g6S0k0JcOIcxyAASDZjvuaVQhtMyrGmwlrK0DAcyAoVi4VeKguUQsNexcY3j1pbo7x3q0fQKdd0BA==
+edSignature: 0mIg/AqLFJVBx0uvh23t3idYrNwMlPL1/a0zsAxrA77MRQyqevjCDDkWGfDlXuEq8CP3PjErwVet0B8gCx1nDw==
 length: 1110
 -->
