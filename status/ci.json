@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T07:44:59Z",
-  "state": "queued",
+  "updatedAt": "2026-12-11T07:45:05Z",
+  "state": "in_progress",
   "durationSeconds": null,
   "checks": {
-    "genesisA": "queued",
+    "genesisA": "in_progress",
     "genesisB": "in_progress",
     "personality": "in_progress",
-    "stability": "queued",
-    "intelBuild": "queued",
+    "stability": "in_progress",
+    "intelBuild": "in_progress",
     "releaseGate": "pending"
   },
   "stages": {
-    "prepare": "pending",
+    "prepare": "in_progress",
     "compile": "pending",
     "worker": "pending",
     "verify": "pending",
@@ -23,5 +23,5 @@
     "signing14_6_3": "success",
     "publication14_6_3": "success"
   },
-  "publishedAt": "2026-12-11T07:45:05Z"
+  "publishedAt": "2026-12-11T07:45:20Z"
 }
