@@ -1,7 +1,6 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-11T07:40:19Z",
-  "updatedAt": "2026-12-11T07:40:09Z",
+  "updatedAt": "2026-12-11T07:43:30Z",
   "state": "pending",
   "durationSeconds": null,
   "checks": {
@@ -11,5 +10,18 @@
     "stability": "pending",
     "intelBuild": "pending",
     "releaseGate": "pending"
-  }
+  },
+  "stages": {
+    "prepare": "pending",
+    "compile": "pending",
+    "worker": "pending",
+    "verify": "pending",
+    "package": "pending",
+    "artifact": "pending"
+  },
+  "delivery": {
+    "signing14_6_3": "success",
+    "publication14_6_3": "success"
+  },
+  "publishedAt": "2026-12-11T07:43:40Z"
 }
