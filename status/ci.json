@@ -7,7 +7,7 @@
     "genesisA": "in_progress",
     "genesisB": "success",
     "personality": "in_progress",
-    "stability": "in_progress",
+    "stability": "success",
     "intelBuild": "in_progress",
     "releaseGate": "pending"
   },
@@ -23,5 +23,5 @@
     "signing14_6_3": "success",
     "publication14_6_3": "success"
   },
-  "publishedAt": "2026-12-11T07:47:35Z"
+  "publishedAt": "2026-12-11T07:47:53Z"
 }
