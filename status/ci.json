@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T07:45:05Z",
-  "state": "in_progress",
-  "durationSeconds": null,
+  "updatedAt": "2026-12-11T07:48:39Z",
+  "state": "success",
+  "durationSeconds": 310,
   "checks": {
     "genesisA": "success",
     "genesisB": "success",
     "personality": "success",
     "stability": "success",
-    "intelBuild": "in_progress",
-    "releaseGate": "pending"
+    "intelBuild": "success",
+    "releaseGate": "success"
   },
   "stages": {
     "prepare": "success",
     "compile": "success",
     "worker": "success",
     "verify": "success",
-    "package": "in_progress",
-    "artifact": "pending"
+    "package": "success",
+    "artifact": "success"
   },
   "delivery": {
     "signing14_6_3": "success",
     "publication14_6_3": "success"
   },
-  "publishedAt": "2026-12-11T07:48:29Z"
+  "publishedAt": "2026-12-11T07:48:47Z"
 }
