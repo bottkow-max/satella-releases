@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T09:49:10Z",
-  "state": "in_progress",
-  "durationSeconds": null,
+  "updatedAt": "2026-12-11T09:49:13Z",
+  "state": "success",
+  "durationSeconds": 232,
   "checks": {
     "genesisA": "success",
     "genesisB": "success",
     "personality": "success",
     "stability": "success",
     "intelBuild": "success",
-    "releaseGate": "in_progress"
+    "releaseGate": "success"
   },
   "stages": {
     "prepare": "success",
@@ -23,5 +23,5 @@
     "signing14_6_3": "success",
     "publication14_6_3": "success"
   },
-  "publishedAt": "2026-12-11T09:49:11Z"
+  "publishedAt": "2026-12-11T09:49:33Z"
 }
