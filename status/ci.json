@@ -5,8 +5,8 @@
   "durationSeconds": null,
   "checks": {
     "genesisA": "in_progress",
-    "genesisB": "in_progress",
-    "personality": "in_progress",
+    "genesisB": "success",
+    "personality": "success",
     "stability": "success",
     "intelBuild": "success",
     "releaseGate": "pending"
@@ -23,5 +23,5 @@
     "signing14_6_3": "success",
     "publication14_6_3": "success"
   },
-  "publishedAt": "2026-12-11T09:15:21Z"
+  "publishedAt": "2026-12-11T09:15:39Z"
 }
