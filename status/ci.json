@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-11T07:04:10Z",
-  "updatedAt": "2026-12-11T06:41:16Z",
-  "state": "success",
-  "durationSeconds": 232,
+  "publishedAt": "2026-12-11T07:36:10Z",
+  "updatedAt": "2026-12-11T07:36:08Z",
+  "state": "in_progress",
+  "durationSeconds": null,
   "checks": {
-    "genesisA": "success",
-    "genesisB": "success",
-    "personality": "success",
-    "stability": "success",
-    "intelBuild": "success",
-    "releaseGate": "success"
+    "genesisA": "in_progress",
+    "genesisB": "in_progress",
+    "personality": "in_progress",
+    "stability": "in_progress",
+    "intelBuild": "in_progress",
+    "releaseGate": "pending"
   }
 }
