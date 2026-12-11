@@ -8,7 +8,7 @@
     "genesisB": "in_progress",
     "personality": "in_progress",
     "stability": "failure",
-    "intelBuild": "in_progress",
+    "intelBuild": "success",
     "releaseGate": "pending"
   },
   "stages": {
@@ -17,11 +17,11 @@
     "worker": "success",
     "verify": "success",
     "package": "success",
-    "artifact": "in_progress"
+    "artifact": "success"
   },
   "delivery": {
     "signing14_6_3": "success",
     "publication14_6_3": "success"
   },
-  "publishedAt": "2026-12-11T10:08:55Z"
+  "publishedAt": "2026-12-11T10:09:13Z"
 }
