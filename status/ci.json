@@ -13,15 +13,15 @@
   },
   "stages": {
     "prepare": "success",
-    "compile": "in_progress",
-    "worker": "pending",
-    "verify": "pending",
-    "package": "pending",
-    "artifact": "pending"
+    "compile": "success",
+    "worker": "success",
+    "verify": "success",
+    "package": "success",
+    "artifact": "success"
   },
   "delivery": {
     "signing14_6_3": "success",
     "publication14_6_3": "success"
   },
-  "publishedAt": "2026-12-11T09:14:26Z"
+  "publishedAt": "2026-12-11T09:15:02Z"
 }
